@@ -1,3 +1,5 @@
 streamlit>=1.48.0
 pandas>=2.3.1
 yfinance>=0.2.65
+plotly>=5.0.0
+
